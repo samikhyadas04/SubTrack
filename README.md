@@ -1,9 +1,10 @@
 # 💳 SubTrack
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0f172a,50:164e63,100:312e81&amp;height=190&amp;section=header&amp;text=SubTrack&amp;fontSize=65&amp;fontColor=67e8f9&amp;fontAlignY=40&amp;desc=Subscription%20%26%20Recurring%20Bill%20Manager&amp;descSize=17&amp;descColor=cbd5e1&amp;descAlignY=70" width="100%" />
+  <img src="assets/subtrack-banner.png"
+       width="100%"
+       alt="SubTrack - Subscription and Bill Manager">
 </p>
-
 <p align="center">
   <b>Track subscriptions. Manage bills. Stay organized.</b>
 </p>
@@ -123,6 +124,4 @@ Open the project in VS Code and run the main JavaFX application class with the r
 
 [![GitHub](https://img.shields.io/badge/GitHub-samikhyadas04-black?style=for-the-badge&amp;logo=github)](https://github.com/samikhyadas04)
 
-<p align="center">
-  Made with ❤️ using Java, JDBC &amp; MySQL
-</p>
+
