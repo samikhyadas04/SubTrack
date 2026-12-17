@@ -10,10 +10,11 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-21-orange?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaFX-Desktop-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Java-26-orange?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaFX-27-blue?style=for-the-badge" />
   <img src="https://img.shields.io/badge/JDBC-Database-green?style=for-the-badge" />
   <img src="https://img.shields.io/badge/MySQL-8.0-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" />
+  <img src="https://img.shields.io/badge/Maven-Build-orange?style=for-the-badge&amp;logo=apachemaven&amp;logoColor=white" />
 </p>
 
 <p align="center">
