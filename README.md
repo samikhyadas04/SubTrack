@@ -68,22 +68,20 @@ Managing multiple subscriptions and recurring bills can be difficult. SubTrack p
 ## 📁 Project Structure
 
 ```text
-SubTrack/
-│
-├── src/
-│   └── main/
-│       ├── java/
-│       │   ├── config/
-│       │   ├── model/
-│       │   ├── dao/
-│       │   ├── service/
-│       │   ├── controller/
-│       │   └── util/
-│       └── resources/
-│
-├── database/
-├── pom.xml
-└── README.md
+src/
+└── main/
+    ├── java/
+    │   └── com/
+    │       └── subtrack/
+    │           ├── App.java
+    │           ├── config/
+    │           ├── model/
+    │           ├── dao/
+    │           ├── service/
+    │           ├── controller/
+    │           └── util/
+    └── resources/
+        └── fxml/
 ```
 
 ## ⚙️ Getting Started
