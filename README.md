@@ -53,7 +53,7 @@ Managing multiple subscriptions and recurring bills can be difficult. SubTrack p
   <img src="https://img.shields.io/badge/MySQL-Database-4479A1?style=flat-square&amp;logo=mysql" />
 </p>
 
-- **Java 21** – Application logic
+- **Java 26** – Application logic
 - **JavaFX** – Desktop user interface
 - **JDBC** – Database connectivity
 - **MySQL 8** – Data storage
