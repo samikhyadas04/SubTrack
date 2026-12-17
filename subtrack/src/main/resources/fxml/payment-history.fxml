@@ -1,0 +1,65 @@
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.subtrack.controller.PaymentController"
+            prefWidth="1000"
+            prefHeight="650"
+            style="-fx-background-color: #f4f6fb;">
+
+    <top>
+        <VBox spacing="10">
+            <padding>
+                <Insets top="30" right="35" bottom="20" left="35"/>
+            </padding>
+
+            <Label text="Payment History"
+                   style="-fx-font-size: 28px; -fx-font-weight: bold;"/>
+
+            <Label text="Track your subscription and bill payments"
+                   style="-fx-text-fill: #777777;"/>
+        </VBox>
+    </top>
+
+    <center>
+        <VBox spacing="20">
+            <padding>
+                <Insets top="10" right="35" bottom="35" left="35"/>
+            </padding>
+
+            <HBox spacing="12">
+                <Button text="+ Add Payment" onAction="#handleAdd"/>
+                <Button text="Edit" onAction="#handleEdit"/>
+                <Button text="Delete" onAction="#handleDelete"/>
+            </HBox>
+
+            <TableView fx:id="paymentTable" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="nameColumn"
+                                 text="Payment Name" prefWidth="170"/>
+
+                    <TableColumn fx:id="typeColumn"
+                                 text="Type" prefWidth="120"/>
+
+                    <TableColumn fx:id="amountColumn"
+                                 text="Amount" prefWidth="120"/>
+
+                    <TableColumn fx:id="dateColumn"
+                                 text="Payment Date" prefWidth="150"/>
+
+                    <TableColumn fx:id="methodColumn"
+                                 text="Method" prefWidth="130"/>
+
+                    <TableColumn fx:id="statusColumn"
+                                 text="Status" prefWidth="120"/>
+                </columns>
+            </TableView>
+
+            <Button text="Back to Dashboard" onAction="#handleBack"/>
+        </VBox>
+    </center>
+
+</BorderPane>

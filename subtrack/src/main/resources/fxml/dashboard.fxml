@@ -1,0 +1,116 @@
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.subtrack.controller.DashboardController"
+            prefWidth="1000"
+            prefHeight="650"
+            style="-fx-background-color: #f4f6fb;">
+
+    <left>
+        <VBox prefWidth="220"
+              spacing="25"
+              style="-fx-background-color: #273469;"
+              BorderPane.alignment="CENTER">
+
+            <padding>
+                <Insets top="35" right="20" bottom="20" left="20"/>
+            </padding>
+
+            <Label text="SubTrack"
+                   style="-fx-font-size: 28px; -fx-font-weight: bold; -fx-text-fill: white;"/>
+
+            <Button text="Dashboard" maxWidth="Infinity"/>
+<Button text="Subscriptions"
+        maxWidth="Infinity"
+        onAction="#handleSubscriptions"/>            
+        <Button text="Bills"
+        maxWidth="Infinity"
+        onAction="#handleBills"/>
+<Button text="Payment History"
+        maxWidth="Infinity"
+        onAction="#handlePaymentHistory"/>            <Button text="Logout" maxWidth="Infinity"/>
+        </VBox>
+    </left>
+
+    <center>
+        <VBox spacing="25">
+            <padding>
+                <Insets top="35" right="35" bottom="35" left="35"/>
+            </padding>
+
+            <Label text="Dashboard"
+                   style="-fx-font-size: 30px; -fx-font-weight: bold;"/>
+
+            <Label fx:id="welcomeLabel"
+                   text="Welcome to SubTrack!"
+                   style="-fx-font-size: 18px;"/>
+
+            <HBox spacing="20">
+
+                <VBox spacing="12" prefWidth="200"
+                      style="-fx-background-color: white; -fx-background-radius: 12;">
+                    <padding>
+                        <Insets top="20" right="20" bottom="20" left="20"/>
+                    </padding>
+
+                    <Label text="Subscriptions"/>
+
+                    <Label fx:id="subscriptionTotalLabel"
+                           text="₹0.00"
+                           style="-fx-font-size: 25px; -fx-font-weight: bold;"/>
+                </VBox>
+
+                <VBox spacing="12" prefWidth="200"
+                      style="-fx-background-color: white; -fx-background-radius: 12;">
+                    <padding>
+                        <Insets top="20" right="20" bottom="20" left="20"/>
+                    </padding>
+
+                    <Label text="Recurring Bills"/>
+
+                    <Label fx:id="billTotalLabel"
+                           text="₹0.00"
+                           style="-fx-font-size: 25px; -fx-font-weight: bold;"/>
+                </VBox>
+
+            </HBox>
+
+            <Label text="Upcoming Payments"
+       style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+<TableView fx:id="upcomingPaymentsTable"
+           prefHeight="250">
+           
+
+    <columns>
+        <TableColumn fx:id="paymentNameColumn"
+                     text="Payment Name"
+                     prefWidth="180"/>
+
+        <TableColumn fx:id="paymentTypeColumn"
+                     text="Type"
+                     prefWidth="100"/>
+
+        <TableColumn fx:id="paymentAmountColumn"
+                     text="Amount"
+                     prefWidth="120"/>
+
+        <TableColumn fx:id="paymentDueDateColumn"
+                     text="Due Date"
+                     prefWidth="120"/>
+
+        <TableColumn fx:id="paymentStatusColumn"
+                     text="Status"
+                     prefWidth="100"/>
+    </columns>
+
+</TableView>
+
+        </VBox>
+    </center>
+
+</BorderPane>

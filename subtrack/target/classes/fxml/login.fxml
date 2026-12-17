@@ -1,0 +1,53 @@
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.subtrack.controller.LoginController"
+      alignment="CENTER"
+      spacing="15"
+      prefWidth="600"
+      prefHeight="450"
+      style="-fx-background-color: #f4f6fb;">
+
+    <padding>
+        <Insets top="40" right="50" bottom="40" left="50"/>
+    </padding>
+
+    <Label text="SubTrack"
+           style="-fx-font-size: 32px; -fx-font-weight: bold; -fx-text-fill: #273469;"/>
+
+    <Label text="Manage your subscriptions smarter"
+           style="-fx-font-size: 14px; -fx-text-fill: #666666;"/>
+
+    <VBox spacing="10" maxWidth="350">
+
+        <Label text="Email"/>
+
+        <TextField fx:id="emailField"
+                   promptText="Enter your email"
+                   prefHeight="40"/>
+
+        <Label text="Password"/>
+
+        <PasswordField fx:id="passwordField"
+                       promptText="Enter your password"
+                       prefHeight="40"/>
+
+        <Button text="Login"
+                onAction="#handleLogin"
+                maxWidth="Infinity"
+                prefHeight="42"
+                style="-fx-background-color: #273469; -fx-text-fill: white; -fx-font-size: 15px;"/>
+
+        <Label fx:id="messageLabel"
+               text=""
+               style="-fx-text-fill: red;"/>
+
+        <Hyperlink text="Don't have an account? Register"
+                   onAction="#handleRegister"/>
+
+    </VBox>
+</VBox>
