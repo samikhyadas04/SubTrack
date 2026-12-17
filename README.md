@@ -96,7 +96,8 @@ cd SubTrack
 **2. Create the database**
 
 ```sql
-mvn clean javafx:run```
+mvn clean javafx:run
+```
 
 **3. Configure database credentials**
 
