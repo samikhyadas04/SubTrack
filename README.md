@@ -54,7 +54,7 @@ Managing multiple subscriptions and recurring bills can be difficult. SubTrack p
 </p>
 
 - **Java 26** – Application logic
-- **JavaFX** – Desktop user interface
+- **JavaFX 27** – Desktop user interface
 - **JDBC** – Database connectivity
 - **MySQL 8** – Data storage
 - **Maven** – Dependency management
