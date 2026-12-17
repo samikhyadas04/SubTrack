@@ -46,12 +46,12 @@ Managing multiple subscriptions and recurring bills can be difficult. SubTrack p
 | 📊 Dashboard | Overview of subscriptions, bills and payments |
 
 ## 🛠️ Tech Stack
-
 <p>
-  <img src="https://img.shields.io/badge/Java-21-orange?style=flat-square&amp;logo=openjdk" />
-  <img src="https://img.shields.io/badge/JavaFX-UI-blue?style=flat-square" />
+  <img src="https://img.shields.io/badge/Java-26-orange?style=flat-square&amp;logo=openjdk" />
+  <img src="https://img.shields.io/badge/JavaFX-27-blue?style=flat-square" />
   <img src="https://img.shields.io/badge/JDBC-Connectivity-green?style=flat-square" />
-  <img src="https://img.shields.io/badge/MySQL-Database-4479A1?style=flat-square&amp;logo=mysql" />
+  <img src="https://img.shields.io/badge/MySQL-8.0-4479A1?style=flat-square&amp;logo=mysql" />
+  <img src="https://img.shields.io/badge/Maven-Build-orange?style=flat-square&amp;logo=apachemaven" />
 </p>
 
 - **Java 26** – Application logic
