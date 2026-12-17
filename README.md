@@ -33,17 +33,22 @@
 ## ✨ Why SubTrack?
 
 Managing multiple subscriptions and recurring bills can be difficult. SubTrack provides a centralized platform to track expenses, monitor due dates and maintain payment records.
-
 ## 🚀 Features
 
-| Feature | Description |
-|:---|:---|
-| 🔐 Authentication | User registration and login |
-| 📺 Subscriptions | Add, update and delete subscriptions |
-| 🧾 Bill Management | Manage recurring monthly bills |
-| 💳 Payment History | Track previous payments |
-| ⏰ Due-Date Tracking | Monitor upcoming and overdue payments |
-| 📊 Dashboard | Overview of subscriptions, bills and payments |
+<table>
+  <tr>
+    <td>🔐 <b>Authentication</b><br>User registration and login</td>
+    <td>📺 <b>Subscriptions</b><br>Add, edit and delete subscriptions</td>
+  </tr>
+  <tr>
+    <td>🧾 <b>Bill Management</b><br>Manage recurring bills</td>
+    <td>💳 <b>Payment History</b><br>Track previous payments</td>
+  </tr>
+  <tr>
+    <td>⏰ <b>Due-Date Tracking</b><br>Monitor upcoming and overdue payments</td>
+    <td>📊 <b>Dashboard</b><br>View an overview of your finances</td>
+  </tr>
+</table>
 
 ## 🛠️ Tech Stack
 <p>
