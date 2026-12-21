@@ -7,7 +7,7 @@ USE subtrack;
 SET @user_id = (
     SELECT id
     FROM users
-    WHERE email = 'demo@example.com'
+    WHERE email = 'sam@example.com'
 );
 
 -- Stop if the demo account does not exist.
